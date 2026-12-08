@@ -1,0 +1,8 @@
+[package]
+name = "heat-system"
+version = "1.0.0"
+edition = "2021"
+description = "Time-decaying wanted-level simulation for open-world game prototypes"
+license = "MIT"
+
+[dependencies]
